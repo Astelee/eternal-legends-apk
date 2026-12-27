@@ -16,15 +16,26 @@ quando o Android pedir).
 
 ## Compilar
 
-O build roda no GitHub Actions (workflow `build_apk.yml`) a cada push na
-`main` ou manualmente. O APK gerado é publicado como artifact e como release.
+### Build local (manual, sem Gradle)
 
-Build local (precisa de JDK 17 + Gradle 8.5):
+O Gradle daemon não funciona nesta VM (memória baixa), então o build é feito
+direto com as ferramentas do Android SDK:
 
 ```sh
-gradle assembleDebug
-# APK em app/build/outputs/apk/debug/app-debug.apk
+./build.sh
+# APK em build/Eternal-Legends-1.apk (e copiado para ./Eternal-Legends-1.apk)
 ```
+
+Requer JDK 17 e Android SDK (platform 34 + build-tools 34). Veja `build.sh`.
+
+### GitHub Actions (pendente)
+
+O workflow `.github/workflows/build_apk.yml` compila o APK no GitHub Actions
+(Gradle 8.5 + Java 17) e publica como artifact e release. **Ainda não foi
+enviado ao GitHub**: o token do `gh` não tem o escopo `workflow`, então o push
+do arquivo de workflow é rejeitado. Para ativar, é preciso autorizar o escopo
+(`gh auth refresh -s workflow`) e enviar o arquivo (backup em
+`~/workspace/wartune-ultra/build_apk.yml.bak`).
 
 ## Assinatura
 
