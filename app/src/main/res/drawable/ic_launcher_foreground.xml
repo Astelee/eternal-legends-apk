@@ -1,22 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Golden crystal -->
-    <path
-        android:fillColor="#C9A227"
-        android:pathData="M54,10 L88,42 L54,98 L20,42 Z" />
-    <!-- Left facet -->
-    <path
-        android:fillColor="#E8C766"
-        android:pathData="M54,10 L54,98 L20,42 Z" />
-    <!-- Right facet -->
-    <path
-        android:fillColor="#A8861B"
-        android:pathData="M54,10 L88,42 L54,98 Z" />
-    <!-- Top highlight -->
-    <path
-        android:fillColor="#F7E08A"
-        android:pathData="M54,10 L70,42 L38,42 Z" />
+    <!-- Ornate golden wings -->
+    <path android:fillColor="#A86B16" android:pathData="M48,45 C37,27 20,20 7,25 C16,30 20,37 22,43 C14,39 9,40 4,44 C18,45 23,53 30,59 C20,56 14,58 10,63 C26,61 34,68 43,70 L50,61 Z"/>
+    <path android:fillColor="#F4D77A" android:pathData="M46,47 C35,31 23,27 14,29 C23,35 27,41 29,48 C21,44 17,45 13,47 C25,49 31,56 40,62 L49,57 Z"/>
+    <path android:fillColor="#D7E4F4" android:pathData="M43,52 C32,42 25,39 20,39 C29,47 31,52 39,59 Z"/>
+    <path android:fillColor="#A86B16" android:pathData="M60,45 C71,27 88,20 101,25 C92,30 88,37 86,43 C94,39 99,40 104,44 C90,45 85,53 78,59 C88,56 94,58 98,63 C82,61 74,68 65,70 L58,61 Z"/>
+    <path android:fillColor="#F4D77A" android:pathData="M62,47 C73,31 85,27 94,29 C85,35 81,41 79,48 C87,44 91,45 95,47 C83,49 77,56 68,62 L59,57 Z"/>
+    <path android:fillColor="#D7E4F4" android:pathData="M65,52 C76,42 83,39 88,39 C79,47 77,52 69,59 Z"/>
+    <!-- Arcane circular crest -->
+    <path android:fillColor="#00000000" android:strokeColor="#D99B2B" android:strokeWidth="2.2" android:pathData="M54,13 C77,13 94,31 94,52 C94,75 76,94 54,94 C32,94 14,75 14,52 C14,31 31,13 54,13 Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#3C91F5" android:strokeWidth="1.5" android:pathData="M54,18 C74,18 89,34 89,52 C89,72 74,88 54,88 C34,88 19,72 19,52 C19,34 34,18 54,18 Z"/>
+    <!-- Sword blade and guard -->
+    <path android:fillColor="#F6E9C5" android:pathData="M54,15 L61,52 L54,68 L47,52 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M54,15 L54,65 L47,52 Z"/>
+    <path android:fillColor="#D99B2B" android:pathData="M54,48 L73,57 L70,63 L54,59 L38,63 L35,57 Z"/>
+    <path android:fillColor="#7A4A13" android:pathData="M51,60 L57,60 L57,78 L51,78 Z"/>
+    <path android:fillColor="#D99B2B" android:pathData="M47,76 L61,76 L64,82 L54,91 L44,82 Z"/>
+    <path android:fillColor="#102E59" android:pathData="M54,78 L60,82 L54,88 L48,82 Z"/>
+    <!-- Blue gems -->
+    <path android:fillColor="#39BDFB" android:pathData="M54,27 L60,34 L54,42 L48,34 Z"/>
+    <path android:fillColor="#B8F1FF" android:pathData="M54,27 L54,42 L48,34 Z"/>
+    <!-- Gold crest base -->
+    <path android:fillColor="#D99B2B" android:pathData="M29,78 L44,84 L54,94 L64,84 L79,78 L72,91 L54,103 L36,91 Z"/>
+    <path android:fillColor="#F4D77A" android:pathData="M36,83 L48,89 L54,96 L60,89 L72,83 L64,94 L54,100 L44,94 Z"/>
 </vector>
