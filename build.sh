@@ -3,7 +3,7 @@
 # Uso: ./build.sh
 # Requer: JDK 17 e Android SDK (cmdline tools + platform 34 + build-tools 34).
 # Configure ANDROID_HOME (ou ANDROID_SDK_ROOT) e JAVA_HOME antes, ou ajuste
-# os caminhos abaixo. O APK assinado (debug) sai em build/Eternal-Legends-5.apk.
+# os caminhos abaixo. O APK assinado (debug) sai em build/Eternal-Legends-6.apk.
 set -euo pipefail
 
 cd "$(dirname "$0")"
@@ -53,10 +53,10 @@ z.close()
 # 7) Alinha e assina.
 "$BT/zipalign" -f 4 build/app-unaligned.apk build/app-aligned.apk
 "$BT/apksigner" sign --ks build/debug.keystore --ks-pass pass:android \
-  --key-pass pass:android --out build/Eternal-Legends-5.apk build/app-aligned.apk
+  --key-pass pass:android --out build/Eternal-Legends-6.apk build/app-aligned.apk
 
 # 8) Verifica.
-"$BT/apksigner" verify build/Eternal-Legends-5.apk
-"$BT/aapt2" dump badging build/Eternal-Legends-5.apk | head -4
-cp build/Eternal-Legends-5.apk ./Eternal-Legends-5.apk
-echo "APK pronto: $(pwd)/Eternal-Legends-5.apk"
+"$BT/apksigner" verify build/Eternal-Legends-6.apk
+"$BT/aapt2" dump badging build/Eternal-Legends-6.apk | head -4
+cp build/Eternal-Legends-6.apk ./Eternal-Legends-6.apk
+echo "APK pronto: $(pwd)/Eternal-Legends-6.apk"
